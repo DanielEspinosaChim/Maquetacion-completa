@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="linea_rosa"></div>
+  <div class="barra_logo_fondo">
+    <div class="barra_logo ancho">
+      <div class="col_logo">
+        <img src="imagenes/logocabecera.jpg" alt="Spa Salon" class="logo_img">
+      </div>
+
+      <div class="col_redes">
+        <a href="#"><img src="imagenes/icono_facebook.jpg" alt="Facebook" class="icono_red"></a>
+        <a href="#"><img src="imagenes/icono_instagram.jpg" alt="Instagram" class="icono_red"></a>
+        <a href="#"><img src="imagenes/icono_twitter.jpg" alt="Twitter" class="icono_red"></a>
+      </div>
+    </div>
+
+  </div>
+  <div class="menu_contenedor">
+    <div class="menu ancho">
+      <a href="#">GALERÍA</a>
+      <a href="#">PRECIOS</a>
+      <a href="#">CONTACTANOS</a>
+      <a href="#">EQUIPO</a>
+    </div>
+  </div>
+
+  <div class="seccion_principal">
+    <div class="contenido_principal">
+      <h1>PROMOCIONES DE MARZO</h1>
+      <p>Se acerca la época de playa y por eso preparamos estas dos <br>promociones ideales para ti.</p>
+      <div class="botones_principal">
+        <a href="#" class="btn_rosa">Solicitar Promoción</a>
+        <a href="https://www.youtube.com/watch?v=w4qaODLR_Xg" target="_blank" class="btn_negro">Ver Video</a>
+      </div>
+    </div>
+  </div>
+  <div class="fondo_blanco">
+    <div class="productos_contenido ancho">
+      <div class="col_texto">
+        <h2>Los productos Science of Beauty</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit
+          voluptatum incidunt aut sed, vitae quas vel consequuntur dolorum ullam
+          neque assumenda totam. At expedita id minus voluptatem laudantium
+          laboriosam! Voluptates molestias soluta dicta cumque nostrum quas quia
+          totam sint minima. Officiis non consequuntur molestias libero at,
+          asperiores vero nam minima.lorem
+          voluptatum incidunt aut sed, vitae quas vel consequuntur dolorum ullam
+          neque assumenda totam.
+        </p>
+      </div>
+      <div class="col_imagen">
+        <img src="imagenes/fotovelas.jpg" alt="Productos de belleza">
+      </div>
+    </div>
+  </div>
+
+
+  <div class="equipo ">
+    <div class="ancho ">
+      <h2>Buscamos talento para integrarlos a nuestro equipo</h2>
+      <div class="equipo-contenedor">
+        <div class="equipo-img">
+          <img src="imagenes/fotoaromatizante.jpg" alt="Botellas de spa y toalla">
+        </div>
+        <div class="equipo-texto">
+          <div class="puesto">
+            <h3>Puesto de trabajo para Recepcionista</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae optio sunt
+              provident perferendis dolores expedita, adipisci molestiae accusamus, quod vero
+              maiores commodi eos sunt pariatur. Illum dolore. Sit sunt magni aut.
+            </p>
+          </div>
+
+          <div class="puesto">
+            <h3>Puesto de trabajo para Masajista</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae optio sunt
+              provident perferendis dolores expedita, adipisci molestiae accusamus, quod vero
+              maiores commodi eos sunt pariatur. Illum dolore. Sit sunt magni aut.
+            </p>
+          </div>
+
+          <div class="puesto">
+            <h3>Puesto de trabajo para Nutriólogo</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae optio sunt
+              provident perferendis dolores expedita, adipisci molestiae accusamus, quod vero
+              maiores commodi eos sunt pariatur. Illum dolore. Sit sunt magni aut.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="contacto ">
+    <div class="ancho">
+      <div class="contenido-contacto">
+
+
+        <div class="col-info ">
+          <h2>Recibe noticias y promociones <br> de SPA SALON</h2>
+          <p>Un lugar para consentirte de pies a cabeza<br>Servicio de salón estética y Spa personalizado</p>
+
+          <p><strong style="color:#ff3b89;">TELÉFONO:</strong> 999 420 8871</p>
+          <p><strong style="color:#ff3b89;">CORREO:</strong> info@spasalon.com</p>
+
+          <div class="form-suscripcion">
+            <label for="email">Tu dirección de correo electrónico</label>
+            <input type="email" id="email" placeholder="*tunombre@example.com" required>
+            <button type="button" id="btn-enviar">Enviar</button>
+          </div>
+        </div>
+
+
+        <div class="col-video ">
+          <h2>Nuestras Instalaciones</h2>
+          <a href="https://www.youtube.com/watch?v=w4qaODLR_Xg" target="_blank">
+            <img src="https://img.youtube.com/vi/w4qaODLR_Xg/maxresdefault.jpg" alt="Video de SPA SALON">
+          </a>
+        </div>
+        
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('btn-enviar').addEventListener('click', function () {
+      const email = document.getElementById('email').value.trim();
+      const patron = /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i;
+
+      if (patron.test(email)) {
+        alert('Correo enviado correctamente.');
+        document.getElementById('email').value = '';
+      } else {
+        alert('Por favor ingresa un correo válido.');
+      }
+    });
+  </script>
+  <div class="footer">
+    <div class="ancho footer-contenido">
+      <div class="footer-logo">
+        <img src="imagenes/logo_spa.png" alt="Logo Spa Salon">
+      </div>
+      <div class="footer-info">
+        <p><strong>Alejandro Daniel Espinosa Chim</strong></p>
+        <p><strong>Programación Web</strong></p>
+        <p><strong>7SA</strong></p>
+      </div>
+    </div>
+  
+  </div>
+  <div class="footer-barra"></div>
+</body>
+
+</html>

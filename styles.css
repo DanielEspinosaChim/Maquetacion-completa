@@ -1,0 +1,390 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Helvetica, Arial, sans-serif;
+  background-color: #fdfaf7;
+}
+
+.borde{
+    border: 2px red solid;
+}
+
+.linea_rosa {
+  width: 100%;
+  height: 8px;
+  background-color: #ff3b89;
+}
+
+.ancho {
+  max-width: 1200px;
+  margin: auto;
+}
+.barra_logo_fondo {
+  width: 100%;
+  background-color: #fdf7ef;
+  border-top: 4px solid #ff3b89;
+  padding: 10px 0;
+}
+
+.barra_logo {
+  font-size: 0;
+}
+
+.col_logo,
+.col_redes {
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 16px;
+}
+
+.col_logo {
+  width: 50%;
+  text-align: left;
+  padding-left: 55px;
+}
+
+.col_redes {
+  width: 50%;
+  text-align: right;
+  padding-right: 55px;
+}
+
+.logo_img {
+  height: 70px;
+}
+
+.icono_red {
+  width: 32px;
+  height: 32px;
+  margin-left: 10px;
+}
+.menu_contenedor {
+  width: 100%;
+  background-color: #fdf7ef;
+  text-align: center;
+  padding-bottom: 10px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;        
+    align-items: center;
+    gap: 230px;                     
+    border: 2px solid #000;
+    width: 1150px;
+    margin: auto;
+    padding: 8px 0;
+    background-color: #fdf7ef;
+  }
+  
+  .menu a {
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 0.2px;
+  }
+  
+  .menu a:hover {
+    color: #ff3b89;
+  }
+  .seccion_principal {
+  background-image: url("imagenes/fondopiedras.jpg"); 
+  background-size: cover;
+  background-position: center 35%;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  position: relative;
+  margin-top: 15px;
+}
+
+.contenido_principal h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.contenido_principal p {
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.botones_principal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+}
+
+.btn_rosa {
+  background-color: #ff3b89;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 14px 18px;
+  align-items: center;
+  border: none;
+  font-size: 12px;
+}
+
+.btn_rosa:hover {
+  background-color: #e02670;
+}
+
+.btn_negro {
+  background-color: transparent;
+  color: white;
+  text-decoration: none;
+  border: 1px solid #ff3b89;
+  font-weight: bold;
+  padding: 14px 18px;
+  align-items: center;
+  font-size: 12px;
+}
+
+.btn_negro:hover {
+  background-color: white;
+  color: #000;
+}
+.fondo_blanco {
+  background-color: #ffffff;
+  padding: 16px 0 50px 0;
+}
+
+.productos_contenido {
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.col_texto {
+  width: 65%;
+  color: #000;
+}
+
+.col_texto h2 {
+  font-family: 'Gotham', sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  letter-spacing: -0.8px; 
+}
+
+.col_texto p {
+  font-size: 13px;
+  line-height: 2.8;
+  text-align:left;
+}
+
+.col_imagen {
+  width: 45%;
+  text-align: right;
+  margin-right: 65px;
+}
+
+.col_imagen img {
+  width: 350px;
+  height: auto;
+}
+.equipo {
+  background-color: #fdfaf7;
+  padding: 40px 0;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+.equipo h2 {
+  font-family: 'Gotham', sans-serif;
+  text-align: center;
+  font-weight:750;
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #000;
+  letter-spacing: -0.3px; 
+}
+
+.equipo-contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 80px;
+}
+
+.equipo-img img {
+  width: 110%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+.equipo-contenedor {
+  margin-left: 0;
+}
+
+.equipo-texto {
+  max-width: 550px;
+}
+
+.puesto {
+  margin-bottom: 20px;
+}
+
+.puesto h3 {
+  font-family: 'Gotham', sans-serif;
+  font-size: 14px;
+  font-weight: 750;
+  color: #000;
+  margin-bottom: 5px;
+  letter-spacing: -0.3px;
+}
+
+.puesto p {
+  font-size: 13px;
+  color: #444;
+  line-height: 2;
+  text-align: justify;
+}
+.contacto {
+  background-color: #fff;      
+  padding: 0px 0;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-top: 20px;
+  padding-bottom: 50px;
+}
+
+.contenido-contacto {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: -30px;                 
+}
+
+.col-info {
+  width: 39.5%;
+}
+.col-video {
+  width: 53%;
+}
+
+.col-info h2 {
+  letter-spacing: -0.3px;
+  font-size: 30px;
+  margin-bottom: 5px;
+  color: #000;
+}
+.col-video h2 {
+  letter-spacing: -0.3px;
+  font-size: 30px;
+  margin-bottom: 48px;
+  color: #000;
+}
+
+.col-info p {
+  line-height: 1.6;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.form-suscripcion {
+  border: 2px solid #ff3b89;
+  padding: 15px 15px;
+  margin-top: 20px;
+  max-width: 400px;
+  background-color: #fff;
+}
+
+
+.form-suscripcion label {
+  display: block;
+  font-weight: bold;
+  font-size: 13px;
+  margin-bottom: 14px;
+  color: #000;
+}
+
+.form-suscripcion input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.form-suscripcion button {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 8px 29px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  display: block;
+  transition: background-color 0.3s ease;
+}
+
+.form-suscripcion button:hover {
+  background-color: #ff3b89;
+  color: #fff;
+}
+
+
+.col-video {
+  text-align:left;
+}
+
+.col-video img {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  padding-left: 20px;
+  background-color: transparent;
+}
+
+.footer {
+  width: 100%;
+  background-color: #fdf7ef; 
+  padding: 25px 0;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+.footer-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-logo img {
+  width: 100px;
+  height: auto;
+  padding-left: 20px;
+}
+
+.footer-info {
+  text-align: right;
+  color: #ff3b89;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.footer-barra {
+  width: 100%;
+  height: 8px;
+  background-color: #ff3b89;
+  
+}
